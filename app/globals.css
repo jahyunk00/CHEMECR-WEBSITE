@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #0a0a0a;
+  --muted: #525252;
+  --border: #e5e5e5;
+  --surface: #fafafa;
+}
+
+body {
+  color: var(--foreground);
+  background: white;
+}

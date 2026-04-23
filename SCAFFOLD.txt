@@ -1,0 +1,9 @@
+CHEMECR-WEBSITE — setup
+1) Create Supabase project. SQL Editor → paste supabase/schema.sql → Run.
+2) Auth → Providers → Email → enable; turn on "Confirm email" off for quick magic-link testing if you want instant login in dev.
+3) Auth → URL configuration: Site URL = http://localhost:3000 (and add your Vercel URL when deployed). Redirect URLs: http://localhost:3000/auth/callback and https://YOUR_VERCEL_DOMAIN/auth/callback
+4) Copy .env.local.example to .env.local and fill NEXT_PUBLIC_* from Project Settings → API.
+5) npm install && npm run dev
+6) Vercel: import repo, add the same env vars, redeploy.
+
+Day field uses UTC calendar date (toISOString slice). Change in app/lib/dates.ts if you want local timezone.
