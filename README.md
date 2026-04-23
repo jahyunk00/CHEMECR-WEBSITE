@@ -1,6 +1,8 @@
 # CHEMECR-WEBSITE
 
-Next.js app with Supabase (magic-link auth, tasks, daily check-ins). Deploy on [Vercel](https://vercel.com) by importing this GitHub repository.
+Website for ChemE Car stuff to happen.
+
+Stack: Next.js with Supabase (magic-link auth, tasks, daily check-ins). Deploy on [Vercel](https://vercel.com) by importing [this repository](https://github.com/jahyunk00/CHEMECR-WEBSITE).
 
 ## Before Vercel
 
