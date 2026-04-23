@@ -22,6 +22,20 @@ Stack: Next.js with Supabase (magic-link auth, tasks, daily check-ins). Deploy o
 
 Redeploy after changing env vars or Supabase auth URLs.
 
+### Set env vars from your laptop (optional)
+
+If the dashboard list is empty or awkward to use, create a [Vercel token](https://vercel.com/account/tokens), copy the project’s **Project ID** from **Settings → General**, then run:
+
+```bash
+export VERCEL_TOKEN="…"
+export VERCEL_PROJECT_ID="prj_…"
+export NEXT_PUBLIC_SUPABASE_URL="https://….supabase.co"
+export NEXT_PUBLIC_SUPABASE_ANON_KEY="eyJ…"
+python3 scripts/sync-vercel-env.py
+```
+
+Use `VERCEL_TEAM_ID` as well if the project lives under a team. Then **Redeploy** on Vercel.
+
 ## Local
 
 ```bash
